@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-02T02:14:06.821Z",
+  "lastUpdated": "2026-12-03T07:06:10.090Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -13,38 +13,9 @@
     "mode": "api"
   },
   "lastResult": {
-    "id": 560656,
-    "utcDate": "2026-11-29T12:00:00Z",
-    "status": "FINISHED",
-    "matchday": 12,
-    "venue": null,
-    "fotmobUrl": null,
-    "competition": {
-      "code": "PL",
-      "name": "Premier League"
-    },
-    "stage": "REGULAR_SEASON",
-    "homeTeam": {
-      "id": 62,
-      "name": "埃弗顿",
-      "shortName": "Everton",
-      "tla": "EVE"
-    },
-    "awayTeam": {
-      "id": 64,
-      "name": "利物浦",
-      "shortName": "Liverpool",
-      "tla": "LIV"
-    },
-    "score": {
-      "home": 1,
-      "away": 1
-    }
-  },
-  "nextFixture": {
     "id": 560663,
     "utcDate": "2026-12-02T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "venue": null,
     "fotmobUrl": null,
@@ -64,6 +35,35 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "tla": "SUN"
+    },
+    "score": {
+      "home": 2,
+      "away": 1
+    }
+  },
+  "nextFixture": {
+    "id": 560676,
+    "utcDate": "2026-12-05T12:30:00Z",
+    "status": "TIMED",
+    "matchday": 14,
+    "venue": null,
+    "fotmobUrl": null,
+    "competition": {
+      "code": "PL",
+      "name": "Premier League"
+    },
+    "stage": "REGULAR_SEASON",
+    "homeTeam": {
+      "id": 61,
+      "name": "切尔西",
+      "shortName": "Chelsea",
+      "tla": "CHE"
+    },
+    "awayTeam": {
+      "id": 64,
+      "name": "利物浦",
+      "shortName": "Liverpool",
+      "tla": "LIV"
     },
     "score": {
       "home": null,
@@ -422,7 +422,7 @@
     {
       "id": 560663,
       "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 13,
       "venue": null,
       "fotmobUrl": null,
@@ -444,8 +444,8 @@
         "tla": "SUN"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
@@ -1183,13 +1183,13 @@
         "shortName": "Arsenal",
         "tla": "ARS"
       },
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 9,
-      "draw": 2,
+      "draw": 3,
       "lost": 1,
-      "points": 29,
-      "goalsFor": 19,
-      "goalsAgainst": 9,
+      "points": 30,
+      "goalsFor": 20,
+      "goalsAgainst": 10,
       "goalDifference": 10
     },
     {
@@ -1200,48 +1200,48 @@
         "shortName": "Man City",
         "tla": "MCI"
       },
-      "playedGames": 12,
-      "won": 7,
+      "playedGames": 13,
+      "won": 8,
       "draw": 2,
       "lost": 3,
-      "points": 23,
-      "goalsFor": 24,
+      "points": 26,
+      "goalsFor": 26,
       "goalsAgainst": 16,
-      "goalDifference": 8
+      "goalDifference": 10
     },
     {
       "position": 3,
-      "team": {
-        "id": 397,
-        "name": "布莱顿",
-        "shortName": "Brighton Hove",
-        "tla": "BHA"
-      },
-      "playedGames": 12,
-      "won": 7,
-      "draw": 1,
-      "lost": 4,
-      "points": 22,
-      "goalsFor": 26,
-      "goalsAgainst": 10,
-      "goalDifference": 16
-    },
-    {
-      "position": 4,
       "team": {
         "id": 64,
         "name": "利物浦",
         "shortName": "Liverpool",
         "tla": "LIV"
       },
-      "playedGames": 12,
-      "won": 6,
+      "playedGames": 13,
+      "won": 7,
       "draw": 4,
       "lost": 2,
-      "points": 22,
-      "goalsFor": 19,
-      "goalsAgainst": 11,
-      "goalDifference": 8
+      "points": 25,
+      "goalsFor": 21,
+      "goalsAgainst": 12,
+      "goalDifference": 9
+    },
+    {
+      "position": 4,
+      "team": {
+        "id": 397,
+        "name": "布莱顿",
+        "shortName": "Brighton Hove",
+        "tla": "BHA"
+      },
+      "playedGames": 13,
+      "won": 7,
+      "draw": 2,
+      "lost": 4,
+      "points": 23,
+      "goalsFor": 26,
+      "goalsAgainst": 10,
+      "goalDifference": 16
     },
     {
       "position": 5,
@@ -1251,11 +1251,11 @@
         "shortName": "Bournemouth",
         "tla": "BOU"
       },
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 6,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
-      "points": 21,
+      "points": 22,
       "goalsFor": 20,
       "goalsAgainst": 15,
       "goalDifference": 5
