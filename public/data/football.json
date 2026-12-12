@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-12T05:49:55.517Z",
+  "lastUpdated": "2026-12-12T22:01:51.034Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -13,38 +13,9 @@
     "mode": "api"
   },
   "lastResult": {
-    "id": 560676,
-    "utcDate": "2026-12-05T12:30:00Z",
-    "status": "FINISHED",
-    "matchday": 14,
-    "venue": null,
-    "fotmobUrl": null,
-    "competition": {
-      "code": "PL",
-      "name": "Premier League"
-    },
-    "stage": "REGULAR_SEASON",
-    "homeTeam": {
-      "id": 61,
-      "name": "切尔西",
-      "shortName": "Chelsea",
-      "tla": "CHE"
-    },
-    "awayTeam": {
-      "id": 64,
-      "name": "利物浦",
-      "shortName": "Liverpool",
-      "tla": "LIV"
-    },
-    "score": {
-      "home": 3,
-      "away": 0
-    }
-  },
-  "nextFixture": {
     "id": 560690,
     "utcDate": "2026-12-12T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "venue": null,
     "fotmobUrl": null,
@@ -64,6 +35,35 @@
       "name": "Leeds United",
       "shortName": "Leeds United",
       "tla": "LEE"
+    },
+    "score": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  "nextFixture": {
+    "id": 560700,
+    "utcDate": "2026-12-19T17:30:00Z",
+    "status": "TIMED",
+    "matchday": 16,
+    "venue": null,
+    "fotmobUrl": null,
+    "competition": {
+      "code": "PL",
+      "name": "Premier League"
+    },
+    "stage": "REGULAR_SEASON",
+    "homeTeam": {
+      "id": 64,
+      "name": "利物浦",
+      "shortName": "Liverpool",
+      "tla": "LIV"
+    },
+    "awayTeam": {
+      "id": 73,
+      "name": "热刺",
+      "shortName": "Tottenham",
+      "tla": "TOT"
     },
     "score": {
       "home": null,
@@ -480,7 +480,7 @@
     {
       "id": 560690,
       "utcDate": "2026-12-12T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "venue": null,
       "fotmobUrl": null,
@@ -502,8 +502,8 @@
         "tla": "LEE"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -1200,13 +1200,13 @@
         "shortName": "Man City",
         "tla": "MCI"
       },
-      "playedGames": 14,
+      "playedGames": 15,
       "won": 8,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
-      "points": 27,
-      "goalsFor": 27,
-      "goalsAgainst": 17,
+      "points": 28,
+      "goalsFor": 30,
+      "goalsAgainst": 20,
       "goalDifference": 10
     },
     {
@@ -1217,17 +1217,34 @@
         "shortName": "Liverpool",
         "tla": "LIV"
       },
-      "playedGames": 14,
+      "playedGames": 15,
       "won": 7,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
-      "points": 25,
+      "points": 26,
       "goalsFor": 21,
       "goalsAgainst": 15,
       "goalDifference": 6
     },
     {
       "position": 4,
+      "team": {
+        "id": 402,
+        "name": "布伦特福德",
+        "shortName": "Brentford",
+        "tla": "BRE"
+      },
+      "playedGames": 15,
+      "won": 6,
+      "draw": 7,
+      "lost": 2,
+      "points": 25,
+      "goalsFor": 28,
+      "goalsAgainst": 13,
+      "goalDifference": 15
+    },
+    {
+      "position": 5,
       "team": {
         "id": 397,
         "name": "布莱顿",
@@ -1242,23 +1259,6 @@
       "goalsFor": 26,
       "goalsAgainst": 10,
       "goalDifference": 16
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 341,
-        "name": "Leeds United",
-        "shortName": "Leeds United",
-        "tla": "LEE"
-      },
-      "playedGames": 14,
-      "won": 6,
-      "draw": 5,
-      "lost": 3,
-      "points": 23,
-      "goalsFor": 19,
-      "goalsAgainst": 12,
-      "goalDifference": 7
     }
   ]
 }
