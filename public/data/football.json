@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-19T11:57:16.801Z",
+  "lastUpdated": "2026-12-19T16:58:32.869Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -1200,14 +1200,14 @@
         "shortName": "Man City",
         "tla": "MCI"
       },
-      "playedGames": 15,
-      "won": 8,
+      "playedGames": 16,
+      "won": 9,
       "draw": 4,
       "lost": 3,
-      "points": 28,
-      "goalsFor": 30,
-      "goalsAgainst": 20,
-      "goalDifference": 10
+      "points": 31,
+      "goalsFor": 32,
+      "goalsAgainst": 21,
+      "goalDifference": 11
     },
     {
       "position": 3,
@@ -1229,6 +1229,23 @@
     {
       "position": 4,
       "team": {
+        "id": 341,
+        "name": "Leeds United",
+        "shortName": "Leeds United",
+        "tla": "LEE"
+      },
+      "playedGames": 16,
+      "won": 7,
+      "draw": 6,
+      "lost": 3,
+      "points": 27,
+      "goalsFor": 20,
+      "goalsAgainst": 12,
+      "goalDifference": 8
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 64,
         "name": "利物浦",
         "shortName": "Liverpool",
@@ -1242,23 +1259,6 @@
       "goalsFor": 21,
       "goalsAgainst": 15,
       "goalDifference": 6
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 402,
-        "name": "布伦特福德",
-        "shortName": "Brentford",
-        "tla": "BRE"
-      },
-      "playedGames": 15,
-      "won": 6,
-      "draw": 7,
-      "lost": 2,
-      "points": 25,
-      "goalsFor": 28,
-      "goalsAgainst": 13,
-      "goalDifference": 15
     }
   ]
 }
