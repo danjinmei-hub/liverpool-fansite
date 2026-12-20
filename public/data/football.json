@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20T17:16:21.599Z",
+  "lastUpdated": "2026-12-20T21:31:22.136Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -1188,9 +1188,9 @@
       "draw": 4,
       "lost": 1,
       "points": 37,
-      "goalsFor": 27,
-      "goalsAgainst": 12,
-      "goalDifference": 15
+      "goalsFor": 28,
+      "goalsAgainst": 14,
+      "goalDifference": 14
     },
     {
       "position": 2,
