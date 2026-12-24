@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-24T05:58:04.432Z",
+  "lastUpdated": "2026-12-24T13:45:41.363Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
     "season": 2026,
-    "currentMatchday": 16
+    "currentMatchday": 17
   },
   "source": {
     "name": "football-data.org",
