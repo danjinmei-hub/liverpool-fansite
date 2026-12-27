@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-27T13:07:28.988Z",
+  "lastUpdated": "2026-12-27T22:11:08.465Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -1183,13 +1183,13 @@
         "shortName": "Arsenal",
         "tla": "ARS"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "points": 37,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
+      "points": 38,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
       "goalDifference": 14
     },
     {
