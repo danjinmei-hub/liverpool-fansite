@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-29T14:56:45.479Z",
+  "lastUpdated": "2026-12-29T23:31:15.245Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -1200,11 +1200,11 @@
         "shortName": "Man City",
         "tla": "MCI"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 10,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
-      "points": 34,
+      "points": 35,
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDifference": 12
@@ -1217,17 +1217,34 @@
         "shortName": "Brighton Hove",
         "tla": "BHA"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 4,
-      "points": 33,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
+      "points": 34,
+      "goalsFor": 37,
+      "goalsAgainst": 12,
       "goalDifference": 25
     },
     {
       "position": 4,
+      "team": {
+        "id": 341,
+        "name": "Leeds United",
+        "shortName": "Leeds United",
+        "tla": "LEE"
+      },
+      "playedGames": 18,
+      "won": 8,
+      "draw": 6,
+      "lost": 4,
+      "points": 30,
+      "goalsFor": 27,
+      "goalsAgainst": 14,
+      "goalDifference": 13
+    },
+    {
+      "position": 5,
       "team": {
         "id": 64,
         "name": "利物浦",
@@ -1242,23 +1259,6 @@
       "goalsFor": 24,
       "goalsAgainst": 17,
       "goalDifference": 7
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 58,
-        "name": "阿斯顿维拉",
-        "shortName": "Aston Villa",
-        "tla": "AVL"
-      },
-      "playedGames": 17,
-      "won": 7,
-      "draw": 7,
-      "lost": 3,
-      "points": 28,
-      "goalsFor": 31,
-      "goalsAgainst": 23,
-      "goalDifference": 8
     }
   ]
 }
