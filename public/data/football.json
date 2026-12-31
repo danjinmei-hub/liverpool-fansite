@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-30T14:13:14.395Z",
+  "lastUpdated": "2026-12-31T00:15:11.966Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -13,38 +13,9 @@
     "mode": "api"
   },
   "lastResult": {
-    "id": 560710,
-    "utcDate": "2026-12-26T17:30:00Z",
-    "status": "FINISHED",
-    "matchday": 17,
-    "venue": null,
-    "fotmobUrl": null,
-    "competition": {
-      "code": "PL",
-      "name": "Premier League"
-    },
-    "stage": "REGULAR_SEASON",
-    "homeTeam": {
-      "id": 322,
-      "name": "Hull City",
-      "shortName": "Hull City",
-      "tla": "HUL"
-    },
-    "awayTeam": {
-      "id": 64,
-      "name": "利物浦",
-      "shortName": "Liverpool",
-      "tla": "LIV"
-    },
-    "score": {
-      "home": 1,
-      "away": 1
-    }
-  },
-  "nextFixture": {
     "id": 560714,
     "utcDate": "2026-12-30T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 18,
     "venue": null,
     "fotmobUrl": null,
@@ -64,6 +35,35 @@
       "name": "利物浦",
       "shortName": "Liverpool",
       "tla": "LIV"
+    },
+    "score": {
+      "home": 2,
+      "away": 5
+    }
+  },
+  "nextFixture": {
+    "id": 560727,
+    "utcDate": "2027-01-02T15:00:00Z",
+    "status": "TIMED",
+    "matchday": 19,
+    "venue": null,
+    "fotmobUrl": null,
+    "competition": {
+      "code": "PL",
+      "name": "Premier League"
+    },
+    "stage": "REGULAR_SEASON",
+    "homeTeam": {
+      "id": 64,
+      "name": "利物浦",
+      "shortName": "Liverpool",
+      "tla": "LIV"
+    },
+    "awayTeam": {
+      "id": 1076,
+      "name": "利兹联",
+      "shortName": "Coventry City",
+      "tla": "COV"
     },
     "score": {
       "home": null,
@@ -567,7 +567,7 @@
     {
       "id": 560714,
       "utcDate": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "venue": null,
       "fotmobUrl": null,
@@ -589,8 +589,8 @@
         "tla": "LIV"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 5
       }
     },
     {
@@ -1183,14 +1183,14 @@
         "shortName": "Arsenal",
         "tla": "ARS"
       },
-      "playedGames": 17,
-      "won": 11,
+      "playedGames": 18,
+      "won": 12,
       "draw": 5,
       "lost": 1,
-      "points": 38,
-      "goalsFor": 29,
-      "goalsAgainst": 15,
-      "goalDifference": 14
+      "points": 41,
+      "goalsFor": 31,
+      "goalsAgainst": 16,
+      "goalDifference": 15
     },
     {
       "position": 2,
@@ -1229,6 +1229,23 @@
     {
       "position": 4,
       "team": {
+        "id": 64,
+        "name": "利物浦",
+        "shortName": "Liverpool",
+        "tla": "LIV"
+      },
+      "playedGames": 18,
+      "won": 9,
+      "draw": 6,
+      "lost": 3,
+      "points": 33,
+      "goalsFor": 29,
+      "goalsAgainst": 19,
+      "goalDifference": 10
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 341,
         "name": "Leeds United",
         "shortName": "Leeds United",
@@ -1242,23 +1259,6 @@
       "goalsFor": 27,
       "goalsAgainst": 14,
       "goalDifference": 13
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "name": "利物浦",
-        "shortName": "Liverpool",
-        "tla": "LIV"
-      },
-      "playedGames": 17,
-      "won": 8,
-      "draw": 6,
-      "lost": 3,
-      "points": 30,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDifference": 7
     }
   ]
 }
