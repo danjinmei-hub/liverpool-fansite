@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2027-01-02T06:00:57.429Z",
+  "lastUpdated": "2027-01-02T13:36:02.457Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
     "season": 2026,
-    "currentMatchday": 19
+    "currentMatchday": 18
   },
   "source": {
     "name": "football-data.org",
@@ -1195,6 +1195,23 @@
     {
       "position": 2,
       "team": {
+        "id": 397,
+        "name": "布莱顿",
+        "shortName": "Brighton Hove",
+        "tla": "BHA"
+      },
+      "playedGames": 19,
+      "won": 11,
+      "draw": 4,
+      "lost": 4,
+      "points": 37,
+      "goalsFor": 38,
+      "goalsAgainst": 12,
+      "goalDifference": 26
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 65,
         "name": "曼城",
         "shortName": "Man City",
@@ -1208,23 +1225,6 @@
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDifference": 12
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 397,
-        "name": "布莱顿",
-        "shortName": "Brighton Hove",
-        "tla": "BHA"
-      },
-      "playedGames": 18,
-      "won": 10,
-      "draw": 4,
-      "lost": 4,
-      "points": 34,
-      "goalsFor": 37,
-      "goalsAgainst": 12,
-      "goalDifference": 25
     },
     {
       "position": 4,
