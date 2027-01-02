@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2027-01-01T19:46:57.996Z",
+  "lastUpdated": "2027-01-02T06:00:57.429Z",
   "competition": {
     "code": "PL",
     "name": "Premier League",
@@ -1229,6 +1229,23 @@
     {
       "position": 4,
       "team": {
+        "id": 341,
+        "name": "Leeds United",
+        "shortName": "Leeds United",
+        "tla": "LEE"
+      },
+      "playedGames": 19,
+      "won": 9,
+      "draw": 6,
+      "lost": 4,
+      "points": 33,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDifference": 15
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 64,
         "name": "利物浦",
         "shortName": "Liverpool",
@@ -1242,23 +1259,6 @@
       "goalsFor": 29,
       "goalsAgainst": 19,
       "goalDifference": 10
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 341,
-        "name": "Leeds United",
-        "shortName": "Leeds United",
-        "tla": "LEE"
-      },
-      "playedGames": 18,
-      "won": 8,
-      "draw": 6,
-      "lost": 4,
-      "points": 30,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "goalDifference": 13
     }
   ]
 }
